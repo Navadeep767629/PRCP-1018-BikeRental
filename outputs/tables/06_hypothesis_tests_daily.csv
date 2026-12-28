@@ -1,0 +1,8 @@
+Factor,Test,Statistic,p_value,Significant (α=0.05)
+season,Kruskal-Wallis,250.9335046488973,4.110755793069794e-54,YES
+weathersit,Kruskal-Wallis,67.17520449165305,2.588747451005407e-15,YES
+mnth,Kruskal-Wallis,284.2883091715609,1.777752869629094e-54,YES
+weekday,Kruskal-Wallis,4.3374571794145975,0.6311103402212379,No
+yr,Mann-Whitney U,22678.0,7.057659374209968e-54,YES
+holiday,Mann-Whitney U,9107.5,0.08323200574660901,No
+workingday,Mann-Whitney U,53607.0,0.11860533018550842,No

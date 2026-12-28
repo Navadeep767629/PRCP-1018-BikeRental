@@ -1,0 +1,11 @@
+Forensic Check,Observed Value,Engineering Implication
+day.csv: Additivity (casual + registered == cnt),True,100% exact — DO NOT use as inputs (leakage!)
+hour.csv sum(cnt) == day.csv cnt (all 731 days),True,Perfect reconciliation between files
+"hour.csv: Missing hour slots (731×24 − 17,379)",165 hrs,76 days have < 24 hours
+day.csv: Zero humidity (2011-03-10),1 day,22 hrs in hour.csv — sensor fault!
+hour.csv: Zero windspeed readings,2180 hrs (12.5%),Below anemometer threshold / disguised missing
+hour.csv: Frozen atemp sensor (2012-08-17),24 hrs,temp 0.62–0.70 while atemp stuck at 0.2424!
+day.csv: Hurricane Sandy (2012-10-29),22 rentals,Lowest day ever; only 1 hr recorded in hour.csv
+day.csv: Historic DC Blizzard (2011-01-27),431 rentals,Only 8 hrs recorded in hour.csv
+day.csv: temp vs. atemp Pearson r,0.9917,Extreme collinearity (>0.99)!
+day.csv: weathersit == 4 (Severe Storm),0 days,Only 3 hrs exist in hour.csv

@@ -1,0 +1,54 @@
+{
+  "model_name": "PRCP-1018-CapitalBikeshare-Blend-v1.0",
+  "selected_cv_strategy": "04. ElasticNet (L1+L2)",
+  "blend_weights": {
+    "DualTarget_GBDT": 0.5,
+    "ExtraTrees": 0.25,
+    "DualTarget_Ridge": 0.25
+  },
+  "target_transform": "sqrt",
+  "feature_cols": [
+    "season",
+    "yr",
+    "mnth",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "hum",
+    "windspeed",
+    "mnth_sin",
+    "mnth_cos",
+    "doy_sin",
+    "doy_cos",
+    "dow_sin",
+    "dow_cos",
+    "is_weekend",
+    "temp_sq",
+    "temp_x_hum",
+    "temp_x_wind",
+    "temp_minus_atemp",
+    "weather_bad",
+    "ideal_weather",
+    "discomfort",
+    "yr_x_temp",
+    "yr_x_workingday"
+  ],
+  "metrics_test_all122": {
+    "RMSE": 1186.1305992843195,
+    "MAE": 941.6148009449809,
+    "R\u00b2": 0.6336282625837029,
+    "RMSLE": 0.5764587674747315,
+    "MAPE (%)": 158.22036889358438
+  },
+  "metrics_test_excl_sandy": {
+    "RMSE": 1148.5507569774657,
+    "MAE": 920.740287045483,
+    "R\u00b2": 0.6340157813752572,
+    "RMSLE": 0.3557998228936643,
+    "MAPE (%)": 29.27136432455166
+  },
+  "trained_on_days": 731,
+  "sklearn_version": "1.6.1"
+}
